@@ -46,45 +46,7 @@ mini-e-commerce/
 └── .gitignore
 ```
 
-## Customization
 
-### Add products
-
-Edit the `PRODUCTS` array in `app.js`:
-
-```javascript
-{
-  id: 10,
-  name: "Your Product",
-  price: 59.99,
-  badge: "new",        // sales | new | hot | trends | null
-  badgeLabel: "New",
-  image: "https://your-image-url.jpg",
-  rating: 5
-}
-```
-
-### Change brand colors
-
-Update CSS variables in `style.css`:
-
-```css
-:root {
-  --primary: #ee1c47;
-  --primary-dark: #c9183b;
-}
-```
-
-### Replace hero image
-
-Change the background URL in `.main-home` inside `style.css`.
-
-## Deploy to GitHub Pages
-
-1. Push this repo to GitHub
-2. Go to **Settings → Pages**
-3. Set **Source** to `main` branch, folder `/ (root)`
-4. Your site will be live at `https://YOUR_USERNAME.github.io/mini-e-commerce/`
 
 ## Browser Support
 
